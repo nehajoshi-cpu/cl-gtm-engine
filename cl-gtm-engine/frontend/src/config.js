@@ -4,4 +4,4 @@
 export const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || '/api'
 
 // Anthropic API key — set VITE_ANTHROPIC_KEY in Netlify environment variables
-export const ANTHROPIC_KEY = import.meta.env.VITE_ANTHROPIC_KEY || ''
+export const ANTHROPIC_KEY = import.meta.env.VITE_GEMINI_KEY || ''
